@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Celestia Blocks</title>
+<meta name="description" content="The page you are looking for does not exist.">
+<meta name="theme-color" content="#0c0724">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/icon-48.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="stylesheet" href="/assets/site.css?v=49770aa8">
+</head>
+<body>
+<main class="yok">
+  <img src="/assets/img/planet-0.webp" width="260" height="260" alt="">
+  <h1>This star is not on the map</h1>
+  <p>The page you are looking for does not exist.</p>
+  <a class="yakinda" href="/">Back to Celestia Blocks</a>
+</main>
+<script>
+  const T = {"en":["This star is not on the map","The page you are looking for does not exist.","Back to Celestia Blocks"],"tr":["Bu yıldız haritada yok","Aradığın sayfa bulunamadı.","Celestia Blocks’a dön"],"es":["Esta estrella no está en el mapa","La página que buscas no existe.","Volver a Celestia Blocks"],"pt":["Esta estrela não está no mapa","A página que você procura não existe.","Voltar para Celestia Blocks"],"de":["Dieser Stern ist nicht auf der Karte","Die gesuchte Seite gibt es nicht.","Zurück zu Celestia Blocks"],"fr":["Cette étoile n’est pas sur la carte","La page que tu cherches n’existe pas.","Retour à Celestia Blocks"]}, l = (navigator.languages || [navigator.language]).map((x) => String(x).slice(0, 2).toLowerCase()).find((x) => T[x]);
+  if (l) { document.documentElement.lang = l; ["h1", "p", "a"].forEach((s, i) => (document.querySelector("main " + s).textContent = T[l][i])); }
+</script>
+</body>
+</html>
