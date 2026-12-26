@@ -520,7 +520,7 @@
     document.querySelectorAll("#langs a").forEach((a) => { a.href = "#" + doc + a.dataset.l; mark(a, a.dataset.l === lang); });
     document.querySelectorAll("#docs a").forEach((a, i) => { a.href = "#" + a.dataset.d + lang; a.textContent = NAMES[lang][i]; mark(a, a.dataset.d === doc); });
     document.documentElement.lang = lang;
-    document.querySelector(".home").href = lang === "en" ? "/#en" : "/" + lang + "/";
+    document.querySelector(".home").href = "" + (lang === "en" ? "/#en" : "/" + lang + "/");
     if (jump) scrollTo(0, 0);
   }
   function mark(a, on) { if (on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); }
