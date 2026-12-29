@@ -103,6 +103,7 @@ h2 { margin-top: 2px; font-size: clamp(1.6rem, 1.35rem + 1vw, 2.1rem); line-heig
 .dunyalar img { width: 104px; height: 104px; margin: 0 auto 8px; object-fit: contain; }
 .dunyalar b { display: block; font: 600 1.1rem/1.2 Fredoka, Nunito, sans-serif; }
 .dunyalar span { display: block; color: var(--altin); font-size: 0.95rem; }
+.dunyalar .az { display: none; }
 .dunyalar small { display: block; margin-top: 4px; color: var(--soluk); font-size: 0.9rem; line-height: 1.4; }
 .madalyon { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 8px; margin-top: 24px; font-size: clamp(0.76rem, 3.8vw, 0.9rem); line-height: 1.3; }
 .madalyon img { width: min(78px, 100%); height: auto; aspect-ratio: 1; margin: 0 auto 8px; border: 1px solid var(--altin-koyu); border-radius: 50%; background: #0e0830; }
@@ -142,6 +143,7 @@ h2 { margin-top: 2px; font-size: clamp(1.6rem, 1.35rem + 1vw, 2.1rem); line-heig
   .durak.ters > .tel { grid-column: 1; justify-self: end; }
   .kupa { justify-content: flex-start; }
   .kupa, .madalyon { text-align: center; }
+  .dunyalar .az { display: list-item; }
   .dunyalar { grid-column: 1 / -1; grid-row: 2; grid-template-columns: repeat(6, minmax(0, 1fr)); max-width: none; margin-top: 70px; padding: 34px 22px; }
 }
 
